@@ -57,7 +57,7 @@ jekyll-minifier:
 feed:
   posts_limit: 200
 
-include: ['_pages', 'CNAME']
+include: ['_pages', 'CNAME', '.well-known']
 
 exclude:
   - Gemfile

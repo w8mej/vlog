@@ -1,0 +1,15 @@
+{
+  "names": {
+    "_": "cb06d12864ddce17a3e99e87b4d3d594fe2fd04deec7176bc23e633f58cd4edf",
+    "w8mej": "cb06d12864ddce17a3e99e87b4d3d594fe2fd04deec7176bc23e633f58cd4edf",
+    "john": "cb06d12864ddce17a3e99e87b4d3d594fe2fd04deec7176bc23e633f58cd4edf"
+  },
+  "relays": {
+    "cb06d12864ddce17a3e99e87b4d3d594fe2fd04deec7176bc23e633f58cd4edf": [
+      "wss://relay.primal.net",
+      "wss://nos.lol",
+      "wss://relay.damus.io",
+      "wss://relay.snort.social"
+    ]
+  }
+}
